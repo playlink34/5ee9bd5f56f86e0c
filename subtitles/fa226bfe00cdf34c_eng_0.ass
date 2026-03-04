@@ -1,0 +1,359 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.28,0:00:08.00,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:00:25.36,0:00:27.52,Default,,0,0,0,,Raven calling Robin.\NOver.
+Dialogue: 0,0:00:27.60,0:00:29.48,Default,,0,0,0,,{\i1}Robin 's communicator.\NMay I help you?{\i0}
+Dialogue: 0,0:00:30.00,0:00:31.20,Default,,0,0,0,,Beast Boy, put Robin on.
+Dialogue: 0,0:00:31.76,0:00:33.28,Default,,0,0,0,,{\i1}He's fighting crime\Nat the moment.{\i0}
+Dialogue: 0,0:00:33.36,0:00:34.60,Default,,0,0,0,,{\i1}Perhaps I can be of assistance.{\i0}
+Dialogue: 0,0:00:34.96,0:00:37.28,Default,,0,0,0,,I'm at the train station\Nand no one's here.
+Dialogue: 0,0:00:37.36,0:00:38.44,Default,,0,0,0,,Are you sure\NI'm in the right place?
+Dialogue: 0,0:00:38.89,0:00:40.45,Default,,0,0,0,,{\i1}Yep.\NThat's the pickup spot.{\i0}
+Dialogue: 0,0:00:40.68,0:00:41.92,Default,,0,0,0,,[Raven]\NWhat if they don't show?
+Dialogue: 0,0:00:42.00,0:00:43.32,Default,,0,0,0,,Am I supposed to\Njust hang around here
+Dialogue: 0,0:00:43.40,0:00:44.96,Default,,0,0,0,,in the middle of\Nnowhere forever?
+Dialogue: 0,0:00:45.04,0:00:45.96,Default,,0,0,0,,{\i1}Stay put.{\i0}
+Dialogue: 0,0:00:46.04,0:00:47.28,Default,,0,0,0,,{\i1}Robin's trusting you to meet{\i0}
+Dialogue: 0,0:00:47.36,0:00:48.32,Default,,0,0,0,,{\i1}that team and take them\Nto the place where{\i0}
+Dialogue: 0,0:00:48.40,0:00:49.40,Default,,0,0,0,,{\i1}the Brotherhood of Evil{\i0}
+Dialogue: 0,0:00:49.48,0:00:50.96,Default,,0,0,0,,{\i1}can't get to them.{\i0}
+Dialogue: 0,0:01:05.88,0:01:08.44,Default,,0,0,0,,- Huh?\N- Are you Raven?
+Dialogue: 0,0:01:09.56,0:01:11.68,Default,,0,0,0,,You've gotta be kidding.
+Dialogue: 0,0:01:13.96,0:01:16.72,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:01:17.76,0:01:21.92,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:01:22.00,0:01:23.20,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:01:23.28,0:01:27.52,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:01:27.60,0:01:28.92,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:01:29.12,0:01:38.60,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:01:38.80,0:01:40.80,Default,,0,0,0,,{\i1}IJ' Teen Titans\NGo H'{\i0}
+Dialogue: 0,0:01:42.72,0:01:47.08,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:01:47.16,0:01:48.24,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:01:48.32,0:01:52.76,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:01:52.84,0:01:54.16,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:01:54.24,0:02:03.92,Default,,0,0,0,,[singing in Japanese]
+Dialogue: 0,0:02:04.00,0:02:05.72,Default,,0,0,0,,{\i1}IJ' Teen Titans\NGo H'{\i0}
+Dialogue: 0,0:02:07.80,0:02:09.48,Default,,0,0,0,,{\i1}IJ' One two three four\NGo H'{\i0}
+Dialogue: 0,0:02:09.56,0:02:10.52,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:02:18.36,0:02:19.32,Default,,0,0,0,,Robin?
+Dialogue: 0,0:02:19.72,0:02:21.16,Default,,0,0,0,,{\i1}Robin 's communicator.\NMay I--{\i0}
+Dialogue: 0,0:02:21.28,0:02:23.00,Default,,0,0,0,,Put Robin on, now!
+Dialogue: 0,0:02:24.60,0:02:27.08,Default,,0,0,0,,{\i1}Uh, he's kind of\Nin the middle of something.{\i0}
+Dialogue: 0,0:02:27.44,0:02:29.56,Default,,0,0,0,,Well, tell him\NI don't do baby-sitting.
+Dialogue: 0,0:02:30.04,0:02:32.84,Default,,0,0,0,,{\i1}Raven told me to tell you\Nshe doesn't baby-sit.{\i0}
+Dialogue: 0,0:02:33.88,0:02:34.84,Default,,0,0,0,,{\i1}Robin says you have to.{\i0}
+Dialogue: 0,0:02:34.96,0:02:36.52,Default,,0,0,0,,Can't someone else do it?
+Dialogue: 0,0:02:36.60,0:02:39.08,Default,,0,0,0,,Starfire likes people.\NOr Cyborg?
+Dialogue: 0,0:02:39.20,0:02:41.12,Default,,0,0,0,,{\i1}Everyone else\Nis on other missions.{\i0}
+Dialogue: 0,0:02:41.20,0:02:42.88,Default,,0,0,0,,{\i1}You're gonna have to--\NOh!{\i0}
+Dialogue: 0,0:02:45.20,0:02:47.20,Default,,0,0,0,,Are you gonna help us, lady?
+Dialogue: 0,0:02:47.92,0:02:49.32,Default,,0,0,0,,[sighs]\NWhich one are you?
+Dialogue: 0,0:02:49.84,0:02:51.68,Default,,0,0,0,,- Melvin.\N- Melvin, huh?
+Dialogue: 0,0:02:51.76,0:02:53.00,Default,,0,0,0,,You're the leader of this team?
+Dialogue: 0,0:02:53.16,0:02:54.28,Default,,0,0,0,,I guess.
+Dialogue: 0,0:02:54.36,0:02:55.80,Default,,0,0,0,,They're always\Nfollowing me around.
+Dialogue: 0,0:02:55.92,0:02:57.76,Default,,0,0,0,,Alright, Melvin.
+Dialogue: 0,0:02:57.84,0:03:00.48,Default,,0,0,0,,I'll take you and your team\Nto the drop-off, but that's it.
+Dialogue: 0,0:03:09.16,0:03:11.28,Default,,0,0,0,,[crying]
+Dialogue: 0,0:03:13.20,0:03:14.40,Default,,0,0,0,,What's wrong with that one?
+Dialogue: 0,0:03:14.48,0:03:16.88,Default,,0,0,0,,I don't know.\NWhat's wrong, Timmy?
+Dialogue: 0,0:03:16.96,0:03:19.68,Default,,0,0,0,,Nobody wanted my hand!
+Dialogue: 0,0:03:19.76,0:03:22.48,Default,,0,0,0,,[crying]
+Dialogue: 0,0:03:22.56,0:03:24.16,Default,,0,0,0,,Melvin, hold Timmy's hand.
+Dialogue: 0,0:03:24.24,0:03:26.60,Default,,0,0,0,,I can't.\NI've gotta hold Bobby's hand.
+Dialogue: 0,0:03:26.68,0:03:28.04,Default,,0,0,0,,Bobby's afraid of trains.
+Dialogue: 0,0:03:28.68,0:03:31.00,Default,,0,0,0,,Right.\NBobby is afraid of trains.
+Dialogue: 0,0:03:31.12,0:03:33.32,Default,,0,0,0,,Timmy, you'll just have to\Nhold his hand.
+Dialogue: 0,0:03:40.68,0:03:43.72,Default,,0,0,0,,Just a two-hour train ride,\Nand it'll all be over.
+Dialogue: 0,0:03:47.84,0:03:49.48,Default,,0,0,0,,You've all got powers.\NWhat can you do?
+Dialogue: 0,0:03:49.93,0:03:51.41,Default,,0,0,0,,Bobby can dance.\NWanna see?
+Dialogue: 0,0:03:51.48,0:03:52.44,Default,,0,0,0,,Uh, no.
+Dialogue: 0,0:03:54.24,0:03:55.24,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:03:55.32,0:03:56.60,Default,,0,0,0,,Mine!
+Dialogue: 0,0:03:56.68,0:03:57.80,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:03:59.53,0:04:00.93,Default,,0,0,0,,- Give it!\N- Quiet!
+Dialogue: 0,0:04:03.28,0:04:07.64,Default,,0,0,0,,We're going to play a game.\NIt's called Don't Bother Raven.
+Dialogue: 0,0:04:07.72,0:04:10.08,Default,,0,0,0,,Rule number one, no talking.
+Dialogue: 0,0:04:11.52,0:04:14.36,Default,,0,0,0,,[chanting]
+Dialogue: 0,0:04:15.24,0:04:16.36,Default,,0,0,0,,[sighing]
+Dialogue: 0,0:04:20.56,0:04:23.08,Default,,0,0,0,,Good idea, Robin.\NPut Raven in charge of the kids.
+Dialogue: 0,0:04:32.52,0:04:34.28,Default,,0,0,0,,Melvin? Timmy?
+Dialogue: 0,0:04:36.64,0:04:38.56,Default,,0,0,0,,[chewing]
+Dialogue: 0,0:04:40.96,0:04:42.36,Default,,0,0,0,,Get out from under there.
+Dialogue: 0,0:04:46.04,0:04:48.00,Default,,0,0,0,,[crying]
+Dialogue: 0,0:04:56.56,0:04:58.12,Default,,0,0,0,,Whose kid is that?
+Dialogue: 0,0:04:58.20,0:04:59.44,Default,,0,0,0,,What a brat.
+Dialogue: 0,0:04:59.52,0:05:02.32,Default,,0,0,0,,My child would never\Nthrow a tantrum.
+Dialogue: 0,0:05:10.36,0:05:11.36,Default,,0,0,0,,[Raven]\NMelvin.
+Dialogue: 0,0:05:14.60,0:05:15.64,Default,,0,0,0,,What are you doing in here?
+Dialogue: 0,0:05:15.72,0:05:17.64,Default,,0,0,0,,Bobby couldn't fit in our car.
+Dialogue: 0,0:05:20.24,0:05:22.48,Default,,0,0,0,,Just squish your\Nimaginary friend down
+Dialogue: 0,0:05:22.56,0:05:25.56,Default,,0,0,0,,and let's go back\Nto our seats.
+Dialogue: 0,0:05:25.64,0:05:27.24,Default,,0,0,0,,Bobby is real.
+Dialogue: 0,0:05:30.44,0:05:32.88,Default,,0,0,0,,Yeah.\NThe blue girl is scary.
+Dialogue: 0,0:05:33.24,0:05:34.88,Default,,0,0,0,,Come on.\NYou can leave Bobby here.
+Dialogue: 0,0:05:34.96,0:05:36.36,Default,,0,0,0,,He'll be fine.
+Dialogue: 0,0:05:36.44,0:05:38.08,Default,,0,0,0,,Timmy's gotta go.
+Dialogue: 0,0:05:38.16,0:05:40.48,Default,,0,0,0,,What do you mean,\Nhe's gotta... Oh.
+Dialogue: 0,0:05:46.32,0:05:47.76,Default,,0,0,0,,You okay in there?
+Dialogue: 0,0:05:47.84,0:05:48.96,Default,,0,0,0,,[toilet flushes]
+Dialogue: 0,0:05:50.76,0:05:53.28,Default,,0,0,0,,If you're done, can we get\Nback to our seats now?
+Dialogue: 0,0:05:53.80,0:05:54.92,Default,,0,0,0,,[giggling]
+Dialogue: 0,0:05:57.96,0:05:58.96,Default,,0,0,0,,Monkey man!
+Dialogue: 0,0:05:59.04,0:06:01.48,Default,,0,0,0,,Timmy, what's a monkey man?
+Dialogue: 0,0:06:01.56,0:06:02.84,Default,,0,0,0,,Mallah.
+Dialogue: 0,0:06:04.20,0:06:05.48,Default,,0,0,0,,Give me the children.
+Dialogue: 0,0:06:06.08,0:06:07.20,Default,,0,0,0,,Run.
+Dialogue: 0,0:06:12.60,0:06:13.84,Default,,0,0,0,,Quick, hide!
+Dialogue: 0,0:06:14.56,0:06:16.00,Default,,0,0,0,,We don't have time for games.
+Dialogue: 0,0:06:18.48,0:06:20.76,Default,,0,0,0,,Come out, come out,\Nwherever you are.
+Dialogue: 0,0:06:25.60,0:06:27.92,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:06:30.48,0:06:31.44,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:06:32.68,0:06:34.96,Default,,0,0,0,,[both]\NEw!
+Dialogue: 0,0:06:39.04,0:06:40.48,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:06:43.88,0:06:45.20,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:06:56.88,0:06:58.28,Default,,0,0,0,,Bobby, come on!
+Dialogue: 0,0:06:59.72,0:07:00.72,Default,,0,0,0,,We can't stop now.
+Dialogue: 0,0:07:01.68,0:07:04.08,Default,,0,0,0,,I'm not going without Bobby.
+Dialogue: 0,0:07:13.92,0:07:15.28,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:07:15.84,0:07:18.16,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:07:21.32,0:07:23.24,Default,,0,0,0,,Bobby, help.
+Dialogue: 0,0:07:24.44,0:07:26.04,Default,,0,0,0,,[banging]
+Dialogue: 0,0:07:28.20,0:07:29.96,Default,,0,0,0,,[children cheering]
+Dialogue: 0,0:07:31.52,0:07:33.96,Default,,0,0,0,,He did it!\NBobby just saved us.
+Dialogue: 0,0:07:34.04,0:07:36.36,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:07:38.04,0:07:39.72,Default,,0,0,0,,We're stranded\Nin the middle of nowhere
+Dialogue: 0,0:07:39.80,0:07:42.48,Default,,0,0,0,,and we've got a big\Ngorilla chasing after us.
+Dialogue: 0,0:07:42.56,0:07:44.00,Default,,0,0,0,,How are we saved?
+Dialogue: 0,0:07:44.96,0:07:46.84,Default,,0,0,0,,[crying]
+Dialogue: 0,0:07:57.88,0:07:58.88,Default,,0,0,0,,Choo-choo gone.
+Dialogue: 0,0:07:59.28,0:08:00.80,Default,,0,0,0,,Yes, choo-choo is gone.
+Dialogue: 0,0:08:01.20,0:08:03.60,Default,,0,0,0,,I'll just have to carry you\Nover the mountain myself.
+Dialogue: 0,0:08:05.40,0:08:06.52,Default,,0,0,0,,We can't fly.
+Dialogue: 0,0:08:06.60,0:08:08.48,Default,,0,0,0,,Teether's tummy gets dizzy.
+Dialogue: 0,0:08:08.56,0:08:11.32,Default,,0,0,0,,We don't have that far to go.\NI'm sure he'll be fine.
+Dialogue: 0,0:08:13.40,0:08:16.04,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:08:17.20,0:08:18.36,Default,,0,0,0,,Blech!
+Dialogue: 0,0:08:18.44,0:08:19.72,Default,,0,0,0,,Nice.
+Dialogue: 0,0:08:19.80,0:08:22.12,Default,,0,0,0,,Told you so.
+Dialogue: 0,0:08:22.20,0:08:24.44,Default,,0,0,0,,Fine, we'll walk.
+Dialogue: 0,0:08:28.20,0:08:29.52,Default,,0,0,0,,UP, up'
+Dialogue: 0,0:08:30.80,0:08:31.92,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:08:32.00,0:08:34.52,Default,,0,0,0,,[crying]
+Dialogue: 0,0:08:34.60,0:08:35.92,Default,,0,0,0,,Carry me!
+Dialogue: 0,0:08:36.01,0:08:37.17,Default,,0,0,0,,Carry me!
+Dialogue: 0,0:08:38.92,0:08:41.08,Default,,0,0,0,,Fine.\NI'll walk.
+Dialogue: 0,0:08:56.64,0:08:57.96,Default,,0,0,0,,[yawning]
+Dialogue: 0,0:08:58.04,0:09:01.04,Default,,0,0,0,,It's past Timmy's bedtime,\Nand we missed dinner.
+Dialogue: 0,0:09:03.52,0:09:05.08,Default,,0,0,0,,We'll stop here for the night.
+Dialogue: 0,0:09:15.92,0:09:17.52,Default,,0,0,0,,Hmm.\NWhat's for dinner?
+Dialogue: 0,0:09:17.60,0:09:21.24,Default,,0,0,0,,Peas, carrots, beans,\Nmore beans.
+Dialogue: 0,0:09:23.05,0:09:26.77,Default,,0,0,0,,N0, no, no, no, no, no, no,
+Dialogue: 0,0:09:26.84,0:09:28.16,Default,,0,0,0,,N0, I10, n0, no, no, no.
+Dialogue: 0,0:09:28.24,0:09:30.16,Default,,0,0,0,,I don't know what he wants.
+Dialogue: 0,0:09:30.24,0:09:31.96,Default,,0,0,0,,[Teether]\NNo, no, no, no, no.
+Dialogue: 0,0:09:37.28,0:09:38.40,Default,,0,0,0,,Weird.
+Dialogue: 0,0:09:40.28,0:09:42.40,Default,,0,0,0,,[crying]
+Dialogue: 0,0:09:42.48,0:09:45.96,Default,,0,0,0,,My blanky.\NYou see my blanky?
+Dialogue: 0,0:09:47.32,0:09:50.80,Default,,0,0,0,,Yes, I see your blanky.\NIt's, uh, pretty.
+Dialogue: 0,0:09:51.76,0:09:55.00,Default,,0,0,0,,My blanky\NSee?
+Dialogue: 0,0:09:55.08,0:09:57.40,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:09:59.04,0:10:01.00,Default,,0,0,0,,Uh, there, there.
+Dialogue: 0,0:10:08.48,0:10:11.44,Default,,0,0,0,,Raven, you forgot to feed Bobby.
+Dialogue: 0,0:10:11.52,0:10:12.80,Default,,0,0,0,,Bobby doesn't need food.
+Dialogue: 0,0:10:12.88,0:10:13.96,Default,,0,0,0,,He's not real.
+Dialogue: 0,0:10:14.44,0:10:15.52,Default,,0,0,0,,Yes, he is.
+Dialogue: 0,0:10:16.52,0:10:18.48,Default,,0,0,0,,Fine.\NBobby can have my dinner.
+Dialogue: 0,0:10:19.08,0:10:20.68,Default,,0,0,0,,Bobby's not in here.
+Dialogue: 0,0:10:20.76,0:10:23.32,Default,,0,0,0,,He has to stay outside\N'cause he's too big.
+Dialogue: 0,0:10:23.40,0:10:24.48,Default,,0,0,0,,Of course.
+Dialogue: 0,0:10:24.56,0:10:26.00,Default,,0,0,0,,Bobby's outside.
+Dialogue: 0,0:10:31.64,0:10:33.12,Default,,0,0,0,,[sighs]\NEat up, Bobby.
+Dialogue: 0,0:10:35.60,0:10:36.56,Default,,0,0,0,,I need backup.
+Dialogue: 0,0:10:36.64,0:10:37.64,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:10:37.72,0:10:39.24,Default,,0,0,0,,Raven calling anyone.
+Dialogue: 0,0:10:39.32,0:10:40.28,Default,,0,0,0,,{\i1}Raven ?{\i0}
+Dialogue: 0,0:10:40.36,0:10:42.08,Default,,0,0,0,,Anyone other than Beast Boy.
+Dialogue: 0,0:10:42.28,0:10:43.64,Default,,0,0,0,,{\i1}Did you finish your mission?{\i0}
+Dialogue: 0,0:10:43.72,0:10:45.56,Default,,0,0,0,,We had a little detour.
+Dialogue: 0,0:10:45.64,0:10:46.88,Default,,0,0,0,,I'll drop them off tomorrow.
+Dialogue: 0,0:10:47.00,0:10:48.48,Default,,0,0,0,,If I survive the night.
+Dialogue: 0,0:10:48.88,0:10:50.24,Default,,0,0,0,,{\i1}Kids are easy.{\i0}
+Dialogue: 0,0:10:50.32,0:10:52.24,Default,,0,0,0,,{\i1}AII you gotta do\Nis make silly faces.{\i0}
+Dialogue: 0,0:10:52.60,0:10:54.12,Default,,0,0,0,,{\i1}Oh, and kids love jokes.{\i0}
+Dialogue: 0,0:10:54.20,0:10:55.80,Default,,0,0,0,,{\i1}This one never fails.{\i0}
+Dialogue: 0,0:10:55.88,0:10:57.68,Default,,0,0,0,,{\i1}Why did the cookie\Ngo to the doctor?{\i0}
+Dialogue: 0,0:11:00.36,0:11:03.56,Default,,0,0,0,,{\i1}- You're supposed to ask why?\N- Why?{\i0}
+Dialogue: 0,0:11:03.64,0:11:07.44,Default,,0,0,0,,{\i1}He went because he was feeling{\i0}\Na {\i1}little crummy.{\i0}
+Dialogue: 0,0:11:07.52,0:11:08.68,Default,,0,0,0,,{\i1}Get it?{\i0}
+Dialogue: 0,0:11:08.76,0:11:10.48,Default,,0,0,0,,[Beast Boy laughing]
+Dialogue: 0,0:11:10.57,0:11:12.17,Default,,0,0,0,,I guess I'm on my own.
+Dialogue: 0,0:11:16.24,0:11:17.96,Default,,0,0,0,,[crying]
+Dialogue: 0,0:11:24.80,0:11:26.04,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:11:27.56,0:11:29.96,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:11:31.92,0:11:34.56,Default,,0,0,0,,So, want to know why\Nthe cookie went to the doctor?
+Dialogue: 0,0:11:34.64,0:11:35.72,Default,,0,0,0,,It felt crummy.
+Dialogue: 0,0:11:35.80,0:11:38.12,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:11:41.24,0:11:45.48,Default,,0,0,0,,Wow, Beast Boy's jokes are\Ntoo immature even for babies.
+Dialogue: 0,0:11:45.56,0:11:47.44,Default,,0,0,0,,You don't baby-sit much,\Ndo you?
+Dialogue: 0,0:11:47.52,0:11:49.88,Default,,0,0,0,,- You can tell?\N- Teether's got gas.
+Dialogue: 0,0:11:49.96,0:11:52.20,Default,,0,0,0,,And what's wrong with\NTimmy Tantrum over there?
+Dialogue: 0,0:11:52.28,0:11:53.60,Default,,0,0,0,,His blanky's ripped.
+Dialogue: 0,0:11:57.72,0:11:59.20,Default,,0,0,0,,[burps]
+Dialogue: 0,0:12:01.24,0:12:02.44,Default,,0,0,0,,[crying]
+Dialogue: 0,0:12:03.76,0:12:04.72,Default,,0,0,0,,[clicking]
+Dialogue: 0,0:12:09.32,0:12:10.44,Default,,0,0,0,,Phew.
+Dialogue: 0,0:12:14.16,0:12:15.12,Default,,0,0,0,,Now what?
+Dialogue: 0,0:12:15.88,0:12:18.72,Default,,0,0,0,,Well, you could tell us\Na bedtime story.
+Dialogue: 0,0:12:18.80,0:12:20.12,Default,,0,0,0,,Kids like stories.
+Dialogue: 0,0:12:20.20,0:12:22.08,Default,,0,0,0,,I don't really know any stories.
+Dialogue: 0,0:12:23.20,0:12:27.44,Default,,0,0,0,,Want story, story, story,\Nstory, story, story, story!
+Dialogue: 0,0:12:28.33,0:12:29.57,Default,,0,0,0,,Okay, okay.
+Dialogue: 0,0:12:29.64,0:12:30.68,Default,,0,0,0,,Let's see.
+Dialogue: 0,0:12:30.76,0:12:31.92,Default,,0,0,0,,Last year on my birthday
+Dialogue: 0,0:12:32.00,0:12:33.84,Default,,0,0,0,,my friends got me a cake\Nand some balloons.
+Dialogue: 0,0:12:36.20,0:12:38.48,Default,,0,0,0,,But I couldn't enjoy it\Nbecause my dad, Trigon,
+Dialogue: 0,0:12:38.56,0:12:40.40,Default,,0,0,0,,this scary red demon with horns\Ntook over the world
+Dialogue: 0,0:12:40.48,0:12:42.12,Default,,0,0,0,,and there was fire everywhere.
+Dialogue: 0,0:12:42.20,0:12:44.20,Default,,0,0,0,,And then this ugly guy Slade\Nwho had a skeleton for a face
+Dialogue: 0,0:12:44.28,0:12:45.24,Default,,0,0,0,,came after me, and...
+Dialogue: 0,0:12:45.36,0:12:47.28,Default,,0,0,0,,[whimperifl9]
+Dialogue: 0,0:12:47.36,0:12:48.88,Default,,0,0,0,,...my friends saved me,\Nand we all had cake.
+Dialogue: 0,0:12:48.96,0:12:50.08,Default,,0,0,0,,The end.
+Dialogue: 0,0:12:57.36,0:12:59.68,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:13:03.56,0:13:05.24,Default,,0,0,0,,We can take this over\Nto the other side.
+Dialogue: 0,0:13:10.80,0:13:12.72,Default,,0,0,0,,Bobby says it doesn't look safe.
+Dialogue: 0,0:13:12.80,0:13:14.76,Default,,0,0,0,,Of course it's safe.\NGet on.
+Dialogue: 0,0:13:23.84,0:13:25.00,Default,,0,0,0,,Melvin.
+Dialogue: 0,0:13:25.08,0:13:27.00,Default,,0,0,0,,Wasn't me.\Nlt was Bobby.
+Dialogue: 0,0:13:41.08,0:13:42.08,Default,,0,0,0,,Monkey man!
+Dialogue: 0,0:13:42.25,0:13:44.57,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:13:48.56,0:13:50.04,Default,,0,0,0,,[crash]
+Dialogue: 0,0:13:50.16,0:13:51.96,Default,,0,0,0,,He's going to get us!
+Dialogue: 0,0:13:52.44,0:13:54.84,Default,,0,0,0,,No, he is not.
+Dialogue: 0,0:13:55.08,0:13:56.36,Default,,0,0,0,,Argh!
+Dialogue: 0,0:13:57.28,0:13:59.28,Default,,0,0,0,,Stay in here.
+Dialogue: 0,0:13:59.36,0:14:00.84,Default,,0,0,0,,Whee!
+Dialogue: 0,0:14:02.84,0:14:05.28,Default,,0,0,0,,[giggling]
+Dialogue: 0,0:14:05.36,0:14:07.68,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:14:08.48,0:14:09.80,Default,,0,0,0,,[growling]
+Dialogue: 0,0:14:14.89,0:14:16.53,Default,,0,0,0,,[Raven grunting]
+Dialogue: 0,0:14:23.36,0:14:24.48,Default,,0,0,0,,Bang
+Dialogue: 0,0:14:25.40,0:14:26.52,Default,,0,0,0,,[giggling]
+Dialogue: 0,0:14:29.88,0:14:31.00,Default,,0,0,0,,[crash]
+Dialogue: 0,0:14:43.96,0:14:45.92,Default,,0,0,0,,I told you to stay inside.
+Dialogue: 0,0:14:48.68,0:14:49.68,Default,,0,0,0,,Monkey man!
+Dialogue: 0,0:14:50.41,0:14:52.25,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:14:55.12,0:14:56.68,Default,,0,0,0,,[metal groaning]
+Dialogue: 0,0:14:56.76,0:14:57.72,Default,,0,0,0,,[snapping]
+Dialogue: 0,0:15:01.00,0:15:02.64,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:15:08.65,0:15:09.85,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:15:22.52,0:15:24.92,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:15:25.00,0:15:27.32,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:15:30.32,0:15:32.00,Default,,0,0,0,,[crash]
+Dialogue: 0,0:15:35.28,0:15:36.88,Default,,0,0,0,,Is everyone okay?
+Dialogue: 0,0:15:37.52,0:15:38.60,Default,,0,0,0,,Blech!
+Dialogue: 0,0:15:39.68,0:15:40.76,Default,,0,0,0,,[both]\NDo it again!
+Dialogue: 0,0:15:40.84,0:15:42.00,Default,,0,0,0,,[both]\NDo it again!
+Dialogue: 0,0:15:42.25,0:15:43.53,Default,,0,0,0,,No again.
+Dialogue: 0,0:15:50.12,0:15:52.68,Default,,0,0,0,,Are we there yet?
+Dialogue: 0,0:15:57.28,0:15:58.68,Default,,0,0,0,,[Raven]\NThere's the drop-off point.
+Dialogue: 0,0:15:59.53,0:16:01.13,Default,,0,0,0,,Finally.\NCome on.
+Dialogue: 0,0:16:10.68,0:16:12.64,Default,,0,0,0,,Bobby says he doesn't think\Nit's safe here.
+Dialogue: 0,0:16:14.68,0:16:17.32,Default,,0,0,0,,- It's fine.\N- But Bobby says--
+Dialogue: 0,0:16:17.40,0:16:19.44,Default,,0,0,0,,For the last time,\NBobby isn't real.
+Dialogue: 0,0:16:22.68,0:16:26.12,Default,,0,0,0,,Yes, he is and you just\Nscared him away.
+Dialogue: 0,0:16:26.20,0:16:28.92,Default,,0,0,0,,Bobby, wait.\NBobby, wait.
+Dialogue: 0,0:16:29.00,0:16:30.20,Default,,0,0,0,,Come back!
+Dialogue: 0,0:16:33.08,0:16:35.88,Default,,0,0,0,,There is no Bobby.\NIt's you, Melvin.
+Dialogue: 0,0:16:35.96,0:16:39.04,Default,,0,0,0,,Your powers.\NYou move things with your mind.
+Dialogue: 0,0:16:39.12,0:16:40.40,Default,,0,0,0,,You're a big girl now.
+Dialogue: 0,0:16:40.48,0:16:42.08,Default,,0,0,0,,You've got to\Ntake charge of your powers
+Dialogue: 0,0:16:42.16,0:16:44.36,Default,,0,0,0,,and stop blaming things\Non your imaginary friend.
+Dialogue: 0,0:16:44.44,0:16:45.68,Default,,0,0,0,,Bobby is real.
+Dialogue: 0,0:16:46.16,0:16:49.44,Default,,0,0,0,,You just can't see him\Nbecause you're a mean lady.
+Dialogue: 0,0:16:51.24,0:16:53.12,Default,,0,0,0,,Let me go!
+Dialogue: 0,0:16:53.20,0:16:54.76,Default,,0,0,0,,Nothing will make me happier.
+Dialogue: 0,0:16:54.84,0:16:57.16,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:59.24,0:17:01.56,Default,,0,0,0,,[bell clanging]
+Dialogue: 0,0:17:04.20,0:17:07.08,Default,,0,0,0,,Welcome, I have been\Nawaiting your arrival.
+Dialogue: 0,0:17:07.16,0:17:08.24,Default,,0,0,0,,They're all yours.
+Dialogue: 0,0:17:08.32,0:17:10.40,Default,,0,0,0,,I shall take\Ngood care of them.
+Dialogue: 0,0:17:10.48,0:17:11.44,Default,,0,0,0,,You need not worry.
+Dialogue: 0,0:17:11.80,0:17:13.92,Default,,0,0,0,,Great.\NGuess that's it.
+Dialogue: 0,0:17:23.60,0:17:24.72,Default,,0,0,0,,[Teether]\NBye-bye.
+Dialogue: 0,0:17:29.64,0:17:30.76,Default,,0,0,0,,[Timmy crying]
+Dialogue: 0,0:17:30.84,0:17:33.52,Default,,0,0,0,,Teether's trying to take\NTimmy's blanket.
+Dialogue: 0,0:17:33.61,0:17:35.93,Default,,0,0,0,,[crying and screaming]
+Dialogue: 0,0:17:37.48,0:17:39.12,Default,,0,0,0,,Timmy just took it back.
+Dialogue: 0,0:17:40.56,0:17:41.64,Default,,0,0,0,,Quiet.
+Dialogue: 0,0:17:44.08,0:17:45.44,Default,,0,0,0,,Too quiet.
+Dialogue: 0,0:17:45.52,0:17:47.84,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:17:48.84,0:17:51.64,Default,,0,0,0,,Timmy! Teether! Melvin!
+Dialogue: 0,0:17:53.28,0:17:54.40,Default,,0,0,0,,[crash]
+Dialogue: 0,0:18:05.96,0:18:08.24,Default,,0,0,0,,Say goodbye to your friends.
+Dialogue: 0,0:18:08.68,0:18:10.40,Default,,0,0,0,,Nobody messes with my kids.
+Dialogue: 0,0:18:17.72,0:18:20.04,Default,,0,0,0,,[lasers firing]
+Dialogue: 0,0:18:36.24,0:18:38.52,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:18:39.24,0:18:41.56,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:18:48.68,0:18:50.04,Default,,0,0,0,,Don't hurt Raven!
+Dialogue: 0,0:18:50.12,0:18:51.52,Default,,0,0,0,,Bad monkey!
+Dialogue: 0,0:18:51.60,0:18:52.68,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:19:02.48,0:19:03.44,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:19:09.04,0:19:10.40,Default,,0,0,0,,Stop it!\NStop it!
+Dialogue: 0,0:19:10.48,0:19:12.16,Default,,0,0,0,,Stop it! Stop it!
+Dialogue: 0,0:19:13.60,0:19:17.52,Default,,0,0,0,,No, no, no, no, no, no, n9, no,\N"0, I10, n0, no, no!
+Dialogue: 0,0:19:17.60,0:19:19.36,Default,,0,0,0,,Stop that crying!
+Dialogue: 0,0:19:21.52,0:19:23.64,Default,,0,0,0,,[spitting]
+Dialogue: 0,0:19:24.97,0:19:26.65,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:19:30.04,0:19:32.00,Default,,0,0,0,,Bobby, you came back!
+Dialogue: 0,0:19:32.08,0:19:33.04,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:19:37.28,0:19:38.64,Default,,0,0,0,,[Melvin]\NHey! YOU ape!
+Dialogue: 0,0:19:41.08,0:19:43.40,Default,,0,0,0,,Why don't you pick on\Nsomeone your own size?
+Dialogue: 0,0:19:43.48,0:19:44.60,Default,,0,0,0,,Bobby, get him.
+Dialogue: 0,0:19:50.08,0:19:52.40,Default,,0,0,0,,[growling]
+Dialogue: 0,0:19:54.00,0:19:56.32,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:20:01.08,0:20:03.40,Default,,0,0,0,,[Mallah grunting]
+Dialogue: 0,0:20:16.00,0:20:17.52,Default,,0,0,0,,Whoa.
+Dialogue: 0,0:20:17.60,0:20:18.92,Default,,0,0,0,,Bobby's real?
+Dialogue: 0,0:20:19.00,0:20:20.20,Default,,0,0,0,,Told you so.
+Dialogue: 0,0:20:21.56,0:20:23.88,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:20:34.04,0:20:36.68,Default,,0,0,0,,This is the last time\NI work with children.
+Dialogue: 0,0:20:41.72,0:20:44.12,Default,,0,0,0,,Thanks, Timmy.\NThanks to all of you.
+Dialogue: 0,0:20:44.20,0:20:46.60,Default,,0,0,0,,Thank Bobby.\NHe's the one who saved us.
+Dialogue: 0,0:20:48.64,0:20:49.64,Default,,0,0,0,,Thanks, Bobby.
+Dialogue: 0,0:20:50.20,0:20:53.68,Default,,0,0,0,,Sorry I thought he was\Njust your imaginary friend.
+Dialogue: 0,0:20:53.76,0:20:56.92,Default,,0,0,0,,Just because I imagined him\Ndoesn't mean he isn't real.
+Dialogue: 0,0:20:57.28,0:20:58.76,Default,,0,0,0,,Why couldn't I see Bobby before?
+Dialogue: 0,0:20:59.12,0:21:02.12,Default,,0,0,0,,Bobby was afraid of you at first\Nso he was hiding
+Dialogue: 0,0:21:02.20,0:21:04.36,Default,,0,0,0,,but now he thinks you're okay,\Ndon't you, Bobby?
+Dialogue: 0,0:21:07.36,0:21:08.92,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:21:09.00,0:21:10.36,Default,,0,0,0,,{\i1}Raven, is everyone safe?{\i0}
+Dialogue: 0,0:21:10.72,0:21:12.20,Default,,0,0,0,,Yeah.\NWe're all fine.
+Dialogue: 0,0:21:12.60,0:21:15.16,Default,,0,0,0,,[Beast Boy] Good, 'cause {\i1}Robin{\i0}\Nneeds you right away for another mission.
+Dialogue: 0,0:21:15.56,0:21:17.68,Default,,0,0,0,,I can't.\NI've gotta watch the kids.
+Dialogue: 0,0:21:17.76,0:21:19.80,Default,,0,0,0,,Raven, it's okay.\NYou can go.
+Dialogue: 0,0:21:19.88,0:21:21.32,Default,,0,0,0,,Your friends need you.
+Dialogue: 0,0:21:21.40,0:21:23.84,Default,,0,0,0,,But what if the Brotherhood\Nof Evil comes back?
+Dialogue: 0,0:21:23.92,0:21:26.12,Default,,0,0,0,,I can't just leave\Nyou kids all alone.
+Dialogue: 0,0:21:26.20,0:21:27.48,Default,,0,0,0,,We're not alone.
+Dialogue: 0,0:21:27.56,0:21:29.76,Default,,0,0,0,,Bobby's here,\Nand we've got each other.
+Dialogue: 0,0:21:31.36,0:21:34.28,Default,,0,0,0,,And you've got me\Nwhenever you need me.
+Dialogue: 0,0:21:40.72,0:21:42.56,Default,,0,0,0,,[Raven]\NOkay, that's enough.
+Dialogue: 0,0:21:44.00,0:21:46.32,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:21:55.00,0:21:57.92,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:58.00,0:22:00.68,Default,,0,0,0,,{\i1}IJ' Teen Titans\NLet's go IJ'{\i0}
+Dialogue: 0,0:22:00.76,0:22:03.40,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:22:03.48,0:22:06.20,Default,,0,0,0,,{\i1}IJ' Teen Titans\NLet's go IJ'{\i0}
+Dialogue: 0,0:22:06.28,0:22:09.08,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:22:09.16,0:22:11.92,Default,,0,0,0,,{\i1}IJ' Teen Titans\NLet's go IJ'{\i0}
